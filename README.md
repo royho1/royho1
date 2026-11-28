@@ -18,7 +18,7 @@ Python, SQL, R, pandas, scikit-learn, PyTorch, Flask, React, Docker, Tableau, Po
 ## Outside of code
 Bass fishing, golf, thrifting, and exploring the Bay Area.
 
-Feel free to reach out!
+Feel free to reach out: [royho.career@gmail.com](mailto:royho.career@gmail.com) · [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
 
 ## GitHub stats
 
