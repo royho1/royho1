@@ -19,3 +19,10 @@ Python, SQL, R, pandas, scikit-learn, PyTorch, Flask, React, Docker, Tableau, Po
 Bass fishing, golf, thrifting, and exploring the Bay Area.
 
 Feel free to reach out!
+
+## GitHub stats
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=royho1&show_icons=true&hide_border=true&commits_year=2026" alt="Roy's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=royho1&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
+</p>
