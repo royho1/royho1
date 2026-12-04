@@ -23,6 +23,6 @@ Feel free to reach out: [royho.career@gmail.com](mailto:royho.career@gmail.com) 
 ## GitHub stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=royho1&show_icons=true&hide_border=true&commits_year=2026" alt="Roy's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=royho1&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=royho1&show_icons=true&hide_border=true&commits_year=2026" alt="Roy's GitHub stats" />
+  <img height="170" src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=royho1&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
 </p>
