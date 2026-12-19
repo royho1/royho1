@@ -18,7 +18,7 @@ Python, SQL, R, pandas, scikit-learn, PyTorch, Flask, React, Docker, Tableau, Po
 ## Outside of code
 Outside of work, I enjoy thrifting, bass fishing, spending time outdoors, and playing basketball and golf. I also love keeping up with fashion and music.
 
-Feel free to reach out: [royho.career@gmail.com](mailto:royho.career@gmail.com) · [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
+Feel free to reach out! [royho.career@gmail.com](mailto:royho.career@gmail.com) · [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
 
 ## GitHub stats
 
