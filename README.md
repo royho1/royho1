@@ -10,7 +10,7 @@ Hi, I'm Roy! I work across data science, engineering, and AI in San Francisco. I
 - **[Drowsy Driver Detection](https://github.com/royho1/drowsy-driver-detection):** Real-time eye-state detection with dlib and OpenCV that alerts tired drivers. Won Best Execution, AISC Winter 2025
 
 ## Research
-First-authoring a 30-page survey on LLM agent autonomy and human oversight (JAIKE), introducing a two-axis framework and a cost model for human oversight. Revise-and-resubmit, publication recommended. Also serving as a peer reviewer for JAIKE, evaluating submissions on [LLM agents / applied AI].
+First-authoring a 30-page survey on LLM agent autonomy and human oversight for the Journal of Artificial Intelligence and Knowledge Engineering (JAIKE), introducing a two-axis framework and a cost model for human oversight. Revise-and-resubmit, publication recommended. Also serving as a peer reviewer for JAIKE, reviewing manuscript submissions on AI and knowledge engineering.
 
 ## Tools I use
 Python, SQL, R, pandas, scikit-learn, PyTorch, Flask, React, Docker, Tableau, Power BI
