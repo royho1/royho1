@@ -1,6 +1,6 @@
 # Roy Ho
 
-Hi, I'm Roy! I'm a data science and AI professional based in San Francisco. I work as an AI Search Strategist at XLR8 AI, where I help brands understand how AI search platforms discover and recommend them. On the side, I'm an AI researcher and peer reviewer for JAIKE, and I build software projects. I graduated from UC Davis with a B.S. in Statistical Data Science and a minor in Computer Science.
+Hi, I'm Roy! I work across data science, engineering, and AI in San Francisco. I'm an AI Search Strategist at XLR8 AI, where I analyze how LLM-powered search platforms retrieve, rank, and cite brands, and turn those signals into visibility strategy. I'm also an AI researcher and peer reviewer for JAIKE, and I co-authored a paper on LLM automation that's currently in peer review. Outside of work, I build end-to-end projects in ML, data pipelines, and full-stack apps, many of which live here. I graduated from UC Davis with a B.S. in Statistical Data Science and a minor in Computer Science.
 
 **Portfolio:** [royho-career.com](https://www.royho-career.com) · **LinkedIn:** [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
 
@@ -16,7 +16,7 @@ Hi, I'm Roy! I'm a data science and AI professional based in San Francisco. I wo
 Python, SQL, R, pandas, scikit-learn, PyTorch, Flask, React, Docker, Tableau, Power BI
 
 ## Outside of code
-Bass fishing, golf, thrifting, and exploring the Bay Area.
+Basketball, golf, bass fishing, thrifting, and exploring the Bay Area.
 
 Feel free to reach out: [royho.career@gmail.com](mailto:royho.career@gmail.com) · [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
 
