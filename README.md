@@ -1,6 +1,6 @@
 # Roy Ho
 
-Hi, I'm Roy! I work across data science, engineering, and AI in San Francisco. I'm an AI Search Strategist at XLR8 AI, where I analyze how LLM-powered search platforms retrieve, rank, and cite brands, and turn those signals into visibility strategy. I'm also an AI researcher and peer reviewer for JAIKE, and I co-authored a paper on LLM automation that's currently in peer review. Outside of work, I build end-to-end projects in ML, data pipelines, and full-stack apps, many of which live here. I graduated from UC Davis with a B.S. in Statistical Data Science and a minor in Computer Science.
+Hi, I'm Roy! I work across data science, engineering, and AI in San Francisco. I'm currently an AI Search Strategist at XLR8 AI, where I analyze how LLM-powered search platforms retrieve, rank, and cite brands, and turn those signals into visibility strategy. I'm also an AI researcher and peer reviewer for JAIKE, and I co-authored a paper on LLM automation that's currently in peer review. Outside of work, I build end-to-end projects in ML, data pipelines, and full-stack apps, many of which live here. I graduated from UC Davis with a B.S. in Statistical Data Science and a minor in Computer Science.
 
 **Portfolio:** [royho-career.com](https://www.royho-career.com) · **LinkedIn:** [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
 
