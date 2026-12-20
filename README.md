@@ -4,18 +4,18 @@ Hi, I'm Roy! I work across data science, engineering, and AI in San Francisco. I
 
 **Portfolio:** [royho-career.com](https://www.royho-career.com) · **LinkedIn:** [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
 
-## What I've built
+## Featured Projects
 - **[SF Restaurant Safety Map](https://github.com/royho1/sf-restaurant-safety-map):** A full-stack app mapping 20,000+ San Francisco health inspections, so you can check a restaurant before you eat there (Python ETL, SQLite, Flask, React, Mapbox, Docker)
 - **[Job Market Analytics Dashboard](https://github.com/royho1/job-market-analysis-dashboard):** Scraped 23,000+ job postings, deduplicated to 6,800+, and built a TF-IDF engine that matches resumes to jobs
 - **[Drowsy Driver Detection](https://github.com/royho1/drowsy-driver-detection):** Real-time eye-state detection with dlib and OpenCV that alerts tired drivers. Won Best Execution, AISC Winter 2025
 
-## Research
+## AI Research
 First-authoring a 30-page survey on LLM agent autonomy and human oversight for the Journal of Artificial Intelligence and Knowledge Engineering (JAIKE), introducing a two-axis framework and a cost model for human oversight. Revise-and-resubmit, publication recommended. Also serving as a peer reviewer for JAIKE, reviewing manuscript submissions on AI and knowledge engineering.
 
-## Tools I use
+## Most Used Tools 
 Python, SQL, R, pandas, scikit-learn, PyTorch, Flask, React, Docker, Tableau, Power BI
 
-## Outside of code
+## Hobbies
 Outside of work, I enjoy thrifting, bass fishing, spending time outdoors, and playing basketball and golf. I also love keeping up with fashion and music.
 
 Feel free to reach out! [royho.career@gmail.com](mailto:royho.career@gmail.com) · [linkedin.com/in/royho1](https://www.linkedin.com/in/royho1/)
